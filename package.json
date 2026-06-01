@@ -1,0 +1,5 @@
+{
+  "name": "hisnik-ponudbe",
+  "private": true,
+  "workspaces": ["frontend", "worker"]
+}
