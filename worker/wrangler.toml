@@ -1,6 +1,7 @@
 name = "hisnik-ponudbe-api"
 main = "src/index.js"
-compatibility_date = "2024-09-01"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
 
 # API key gre v .dev.vars za lokalni razvoj:
 # ANTHROPIC_API_KEY=sk-ant-...
